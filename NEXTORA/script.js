@@ -105,8 +105,8 @@ function applyLanguage() {
     if (firstText) firstText.nodeValue = groupNames[index] + ' ';
   });
   const labels = norwegian
-    ? {home:'Hjem',story:'Vår historie',info:'Info',minecraft:'Minecraft-hosting',pricing:'Priser',features:'Funksjoner',status:'Status',changelog:'Endringslogg',contact:'Kontakt',docs:'Dokumentasjon',guides:'Veiledninger',support:'Spørsmål og svar',api:'API',login:'Logg inn',register:'Registrer',settings:'Innstillinger',dashboard:'Kontrollpanel'}
-    : {home:'Home',story:'Our Story',info:'Info',minecraft:'Minecraft Hosting',pricing:'Pricing',features:'Features',status:'Status',changelog:'Changelog',contact:'Contact',docs:'Docs',guides:'Guides',support:'FAQ',api:'API',login:'Login',register:'Register',settings:'Settings',dashboard:'Dashboard'};
+    ? {home:'Hjem',story:'Vår historie',whyus:'Hvorfor oss?',info:'Info',minecraft:'Minecraft-hosting',pricing:'Priser',features:'Funksjoner',status:'Status',changelog:'Endringslogg',contact:'Kontakt',docs:'Dokumentasjon',guides:'Veiledninger',support:'Spørsmål og svar',api:'API',login:'Logg inn',register:'Registrer',settings:'Innstillinger',dashboard:'Kontrollpanel'}
+    : {home:'Home',story:'Our Story',whyus:'Why Us?',info:'Info',minecraft:'Minecraft Hosting',pricing:'Pricing',features:'Features',status:'Status',changelog:'Changelog',contact:'Contact',docs:'Docs',guides:'Guides',support:'FAQ',api:'API',login:'Login',register:'Register',settings:'Settings',dashboard:'Dashboard'};
   navLinks.forEach((link) => {
     const textNode = [...link.childNodes].find((node) => node.nodeType === Node.TEXT_NODE);
     if (textNode) textNode.nodeValue = labels[link.dataset.panel] + ' ';

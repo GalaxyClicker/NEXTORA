@@ -7,7 +7,7 @@ const ROOT = __dirname;
 const PORT = Number(process.env.PORT || 4173);
 const STAFF_EMAIL = 'nextorahosting@outlook.com';
 const AUTH_FILE = path.join(ROOT, '.nextora-staff.json');
-const EDITABLE = new Set(['index.html', 'styles.css', 'script.js', 'translations.js']);
+const EDITABLE = new Set(['index.html', 'styles.css', 'script.js', 'translations.js', 'planner.js', 'setup-guide.js']);
 const sessions = new Map();
 const attempts = new Map();
 
